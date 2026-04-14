@@ -1,0 +1,103 @@
+# ──────────────────────────────────────────────
+#  slop-cleaner  •  .gitignore
+# ──────────────────────────────────────────────
+
+# ── Virtual environments ───────────────────────
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ── Python bytecode & caches ──────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Build / packaging ─────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.whl
+
+# ── Type stubs / mypy ─────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+*.pyi
+!py.typed
+
+# ── Testing & coverage ────────────────────────
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+nosetests.xml
+*.cover
+*.log
+
+# ── Tool-generated outputs ────────────────────
+slop-output/
+slop-audit.json
+audit-results.json
+dep-graph.json
+SLOP_REPORT.md
+ARCHITECTURE.md
+FUNCTION_MAP.md
+
+# ── Jupyter ───────────────────────────────────
+.ipynb_checkpoints
+*.ipynb
+
+# ── OS artefacts ──────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Editors & IDEs ────────────────────────────
+# VS Code (keep extensions.json and launch.json if desired)
+.vscode/settings.json
+.vscode/tasks.json
+# JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+.#*
+# Sublime
+*.sublime-workspace
+
+# ── Secrets / credentials ─────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# ── Temporary files ───────────────────────────
+*.tmp
+*.bak
+*.slop_backup
+/tmp/

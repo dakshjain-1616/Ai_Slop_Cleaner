@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slop-cleaner"
+version = "0.1.0"
+description = "AST-powered dead-import remover, complexity detector, and code-quality tool for Python & TypeScript"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+keywords = ["code-cleanup", "ast", "unused-imports", "dead-code", "tree-sitter", "refactoring", "linter"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "tree-sitter>=0.25.0",
+    "tree-sitter-python>=0.23.0",
+    "tree-sitter-typescript>=0.23.0",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-org/slop-cleaner"
+Documentation = "https://github.com/your-org/slop-cleaner#readme"
+Repository = "https://github.com/your-org/slop-cleaner.git"
+"Bug Tracker" = "https://github.com/your-org/slop-cleaner/issues"
+
+[project.scripts]
+slop-clean = "cli.main:main"
+slop-audit = "cli.main:audit_main"
+
+[tool.pytest.ini_options]
+# Only run the parser unit tests by default.
+# Example project tests must be run from within their own directory:
+#   cd examples/todo_app && pytest tests/
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["parsers*", "cli*", "engines*"]
+
+[tool.setuptools.package-dir]
+"" = "."

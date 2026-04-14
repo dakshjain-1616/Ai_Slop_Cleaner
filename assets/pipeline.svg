@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="200" viewBox="0 0 920 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#484f58"/>
+    </marker>
+    <!-- Phase glow filters -->
+    <filter id="glow1"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glow2"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <!-- Background card -->
+  <rect width="920" height="200" rx="14" fill="url(#bg)"/>
+  <rect width="920" height="200" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Header label -->
+  <text x="460" y="28" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" fill="#484f58" letter-spacing="3">SLOP-CLEAN  PIPELINE</text>
+
+  <!-- ─── Phase 1 · AUDIT ─── -->
+  <g transform="translate(22,44)">
+    <rect width="148" height="110" rx="10" fill="#0d1f38" stroke="#58a6ff" stroke-width="1.5"/>
+    <rect width="148" height="6" rx="3" fill="#58a6ff" y="0"/>
+    <text x="74" y="38" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" fill="#58a6ff">①</text>
+    <text x="74" y="62" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Audit</text>
+    <text x="74" y="79" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">AST scan · imports</text>
+    <text x="74" y="94" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">complexity scores</text>
+  </g>
+
+  <!-- Arrow 1→2 -->
+  <line x1="172" y1="99" x2="196" y2="99" stroke="#484f58" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- ─── Phase 2 · ANALYZE ─── -->
+  <g transform="translate(198,44)">
+    <rect width="148" height="110" rx="10" fill="#0f2a1f" stroke="#3fb950" stroke-width="1.5"/>
+    <rect width="148" height="6" rx="3" fill="#3fb950" y="0"/>
+    <text x="74" y="38" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" fill="#3fb950">②</text>
+    <text x="74" y="62" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Analyze</text>
+    <text x="74" y="79" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">call-graph · dead</text>
+    <text x="74" y="94" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">function detection</text>
+  </g>
+
+  <!-- Arrow 2→3 -->
+  <line x1="348" y1="99" x2="372" y2="99" stroke="#484f58" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- ─── Phase 3 · CLEAN ─── -->
+  <g transform="translate(374,44)">
+    <rect width="148" height="110" rx="10" fill="#2a1a0f" stroke="#f78166" stroke-width="1.5"/>
+    <rect width="148" height="6" rx="3" fill="#f78166" y="0"/>
+    <text x="74" y="38" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" fill="#f78166">③</text>
+    <text x="74" y="62" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Clean</text>
+    <text x="74" y="79" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">atomic patches ·</text>
+    <text x="74" y="94" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">backup &amp; rollback</text>
+  </g>
+
+  <!-- Arrow 3→4 -->
+  <line x1="524" y1="99" x2="548" y2="99" stroke="#484f58" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- ─── Phase 4 · VERIFY ─── -->
+  <g transform="translate(550,44)">
+    <rect width="148" height="110" rx="10" fill="#0f2a0f" stroke="#56d364" stroke-width="1.5"/>
+    <rect width="148" height="6" rx="3" fill="#56d364" y="0"/>
+    <text x="74" y="38" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" fill="#56d364">④</text>
+    <text x="74" y="62" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Verify</text>
+    <text x="74" y="79" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">run pytest · auto-</text>
+    <text x="74" y="94" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">rollback on failure</text>
+  </g>
+
+  <!-- Arrow 4→5 -->
+  <line x1="700" y1="99" x2="724" y2="99" stroke="#484f58" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- ─── Phase 5 · DOCUMENT ─── -->
+  <g transform="translate(726,44)">
+    <rect width="168" height="110" rx="10" fill="#1a0f2a" stroke="#bc8cff" stroke-width="1.5"/>
+    <rect width="168" height="6" rx="3" fill="#bc8cff" y="0"/>
+    <text x="84" y="38" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" fill="#bc8cff">⑤</text>
+    <text x="84" y="62" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Document</text>
+    <text x="84" y="79" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">ARCHITECTURE.md</text>
+    <text x="84" y="94" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">SLOP_REPORT.md</text>
+  </g>
+
+  <!-- Bottom label -->
+  <text x="460" y="186" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" fill="#484f58">each phase is atomic · tests must pass before changes are committed</text>
+</svg>

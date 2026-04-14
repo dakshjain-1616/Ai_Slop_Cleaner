@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="310" viewBox="0 0 920 310" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="920" height="310" rx="14" fill="url(#bg2)"/>
+  <rect width="920" height="310" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="460" y="28" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" fill="#484f58" letter-spacing="3">BEFORE  ·  AFTER</text>
+
+  <!-- ═══════════════  LEFT PANEL — BEFORE  ═══════════════ -->
+  <g transform="translate(18,42)">
+    <rect width="400" height="252" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <!-- Header bar -->
+    <rect width="400" height="34" rx="10" fill="#161b22"/>
+    <rect width="400" height="10" y="24" fill="#161b22"/>
+    <!-- traffic lights -->
+    <circle cx="18" cy="17" r="5" fill="#ff5f57"/>
+    <circle cx="34" cy="17" r="5" fill="#ffbd2e"/>
+    <circle cx="50" cy="17" r="5" fill="#28c840"/>
+    <text x="200" y="22" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#8b949e">user_service.py  —  BEFORE</text>
+
+    <!-- Code lines -->
+    <!-- Removed import lines with strikethrough -->
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">
+      <!-- Line numbers -->
+      <text x="16" y="62"  fill="#484f58">1</text>
+      <text x="16" y="79"  fill="#484f58">2</text>
+      <text x="16" y="96"  fill="#484f58">3</text>
+      <text x="16" y="113" fill="#484f58">4</text>
+      <text x="16" y="130" fill="#484f58">5</text>
+      <text x="16" y="147" fill="#484f58">6</text>
+      <text x="16" y="164" fill="#484f58">7</text>
+      <text x="16" y="181" fill="#484f58">8</text>
+      <text x="16" y="198" fill="#484f58">9</text>
+      <text x="16" y="215" fill="#484f58">10</text>
+      <text x="16" y="232" fill="#484f58">11</text>
+      <text x="16" y="249" fill="#484f58">12</text>
+
+      <!-- Removed lines — red bg + strikethrough -->
+      <rect x="36" y="50" width="346" height="16" rx="2" fill="#3d1414" opacity="0.8"/>
+      <text x="42" y="62" fill="#f85149">import os</text>
+      <text x="312" y="62" fill="#f85149" font-size="10">✕ unused</text>
+      <line x1="42" y1="59" x2="170" y2="59" stroke="#f85149" stroke-width="1" opacity="0.6"/>
+
+      <rect x="36" y="67" width="346" height="16" rx="2" fill="#3d1414" opacity="0.8"/>
+      <text x="42" y="79" fill="#f85149">import sys</text>
+      <text x="312" y="79" fill="#f85149" font-size="10">✕ unused</text>
+      <line x1="42" y1="76" x2="178" y2="76" stroke="#f85149" stroke-width="1" opacity="0.6"/>
+
+      <rect x="36" y="84" width="346" height="16" rx="2" fill="#3d1414" opacity="0.8"/>
+      <text x="42" y="96" fill="#f85149">import copy</text>
+      <text x="312" y="96" fill="#f85149" font-size="10">✕ unused</text>
+      <line x1="42" y1="93" x2="186" y2="93" stroke="#f85149" stroke-width="1" opacity="0.6"/>
+
+      <rect x="36" y="101" width="346" height="16" rx="2" fill="#3d1414" opacity="0.8"/>
+      <text x="42" y="113" fill="#f85149">import threading</text>
+      <text x="312" y="113" fill="#f85149" font-size="10">✕ unused</text>
+      <line x1="42" y1="110" x2="218" y2="110" stroke="#f85149" stroke-width="1" opacity="0.6"/>
+
+      <!-- Kept lines -->
+      <text x="42" y="130" fill="#79c0ff">from</text>
+      <text x="78" y="130" fill="#e6edf3"> typing </text>
+      <text x="132" y="130" fill="#79c0ff">import</text>
+      <text x="186" y="130" fill="#e6edf3"> List, Optional, Dict</text>
+
+      <text x="42" y="147" fill="#79c0ff">from</text>
+      <text x="78" y="147" fill="#e6edf3"> app.models </text>
+      <text x="162" y="147" fill="#79c0ff">import</text>
+      <text x="216" y="147" fill="#e6edf3"> User, hash_password</text>
+
+      <text x="42" y="164" fill="#e6edf3"> </text>
+
+      <!-- High-complexity marker -->
+      <rect x="36" y="169" width="346" height="16" rx="2" fill="#2a1f00" opacity="0.8"/>
+      <text x="42" y="181" fill="#e3b341">def register_user(name, email, pwd):</text>
+      <text x="290" y="181" fill="#e3b341" font-size="10">⚠ complexity 13</text>
+
+      <text x="42" y="198" fill="#8b949e">    if not name: return None</text>
+      <text x="42" y="215" fill="#8b949e">    elif len(name) &lt; 2: return None</text>
+      <text x="42" y="232" fill="#8b949e">    elif len(name) &gt; 100: return None</text>
+      <text x="42" y="249" fill="#8b949e">    ...</text>
+    </g>
+  </g>
+
+  <!-- Center arrow -->
+  <g transform="translate(428,145)">
+    <rect width="64" height="36" rx="18" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+    <text x="32" y="23" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="18" fill="#58a6ff">→</text>
+  </g>
+
+  <!-- ═══════════════  RIGHT PANEL — AFTER  ═══════════════ -->
+  <g transform="translate(502,42)">
+    <rect width="400" height="252" rx="10" fill="#0d1117" stroke="#238636" stroke-width="1.5"/>
+    <!-- Header bar -->
+    <rect width="400" height="34" rx="10" fill="#161b22"/>
+    <rect width="400" height="10" y="24" fill="#161b22"/>
+    <circle cx="18" cy="17" r="5" fill="#ff5f57"/>
+    <circle cx="34" cy="17" r="5" fill="#ffbd2e"/>
+    <circle cx="50" cy="17" r="5" fill="#28c840"/>
+    <text x="200" y="22" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#8b949e">user_service.py  —  AFTER</text>
+
+    <!-- Code lines -->
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">
+      <text x="16" y="62"  fill="#484f58">1</text>
+      <text x="16" y="79"  fill="#484f58">2</text>
+      <text x="16" y="96"  fill="#484f58">3</text>
+      <text x="16" y="113" fill="#484f58">4</text>
+      <text x="16" y="130" fill="#484f58">5</text>
+      <text x="16" y="147" fill="#484f58">6</text>
+      <text x="16" y="164" fill="#484f58">7</text>
+
+      <text x="42" y="62" fill="#79c0ff">from</text>
+      <text x="78" y="62" fill="#e6edf3"> typing </text>
+      <text x="132" y="62" fill="#79c0ff">import</text>
+      <text x="186" y="62" fill="#e6edf3"> List, Optional, Dict</text>
+
+      <text x="42" y="79" fill="#79c0ff">from</text>
+      <text x="78" y="79" fill="#e6edf3"> app.models </text>
+      <text x="162" y="79" fill="#79c0ff">import</text>
+      <text x="216" y="79" fill="#e6edf3"> User, hash_password</text>
+
+      <text x="42" y="96"  fill="#e6edf3"> </text>
+      <text x="42" y="113" fill="#e6edf3"> </text>
+
+      <text x="42" y="130" fill="#d2a8ff">def</text>
+      <text x="68" y="130" fill="#79c0ff"> register_user</text>
+      <text x="210" y="130" fill="#e6edf3">(name, email, pwd):</text>
+
+      <text x="42" y="147" fill="#8b949e">    if not name: return None</text>
+      <text x="42" y="164" fill="#8b949e">    elif len(name) &lt; 2: return None</text>
+    </g>
+
+    <!-- "4 imports removed" badge -->
+    <g transform="translate(20,185)">
+      <rect width="172" height="26" rx="6" fill="#0f2a1f" stroke="#3fb950" stroke-width="1"/>
+      <text x="86" y="17" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#3fb950">✓  4 imports removed</text>
+    </g>
+
+    <!-- "tests still pass" badge -->
+    <g transform="translate(208,185)">
+      <rect width="172" height="26" rx="6" fill="#0f2a1f" stroke="#56d364" stroke-width="1"/>
+      <text x="86" y="17" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#56d364">✓  all tests passing</text>
+    </g>
+
+    <!-- "complexity flagged" badge -->
+    <g transform="translate(20,222)">
+      <rect width="360" height="26" rx="6" fill="#2a1f00" stroke="#e3b341" stroke-width="1"/>
+      <text x="180" y="17" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#e3b341">⚠  register_user  complexity 13  (manual refactor needed)</text>
+    </g>
+  </g>
+
+  <!-- Bottom label -->
+  <text x="460" y="296" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" fill="#484f58">HIGH-confidence fixes applied automatically · MEDIUM issues reported for human review</text>
+</svg>

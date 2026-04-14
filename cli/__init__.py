@@ -1,0 +1,1 @@
+"""Slop Cleaner CLI package."""

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="220" viewBox="0 0 920 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="920" height="220" rx="14" fill="url(#bg3)"/>
+  <rect width="920" height="220" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+
+  <text x="460" y="28" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" fill="#484f58" letter-spacing="3">WHAT  SLOP-CLEANER  DETECTS  &amp;  FIXES</text>
+
+  <!-- Card 1 — Unused Imports -->
+  <g transform="translate(18,44)">
+    <rect width="206" height="154" rx="10" fill="#0d1f38" stroke="#58a6ff" stroke-width="1.5"/>
+    <rect width="206" height="5" rx="3" fill="#58a6ff"/>
+    <text x="103" y="36" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13" font-weight="700" fill="#58a6ff">Unused Imports</text>
+    <text x="103" y="54" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">AST-based · no regex false hits</text>
+    <line x1="16" y1="64" x2="190" y2="64" stroke="#21262d" stroke-width="1"/>
+    <text x="22" y="82"  font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#f85149">import os</text>
+    <text x="22" y="99"  font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#f85149">import threading</text>
+    <text x="22" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#f85149">from X import A, B</text>
+    <text x="22" y="137" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#3fb950">→ surgically removed</text>
+    <text x="22" y="152" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#3fb950">→ partial-line rewrite</text>
+  </g>
+
+  <!-- Card 2 — Dead Code -->
+  <g transform="translate(238,44)">
+    <rect width="206" height="154" rx="10" fill="#0f2a1f" stroke="#3fb950" stroke-width="1.5"/>
+    <rect width="206" height="5" rx="3" fill="#3fb950"/>
+    <text x="103" y="36" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13" font-weight="700" fill="#3fb950">Dead Code</text>
+    <text x="103" y="54" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">call-graph · never-called fns</text>
+    <line x1="16" y1="64" x2="190" y2="64" stroke="#21262d" stroke-width="1"/>
+    <text x="22" y="82"  font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#e3b341">def _old_helper():</text>
+    <text x="22" y="99"  font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#e3b341">class LegacyAdapter:</text>
+    <text x="22" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#e3b341">def _export_csv():</text>
+    <text x="22" y="137" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">→ reported in SLOP_REPORT</text>
+    <text x="22" y="152" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">→ manual review flag</text>
+  </g>
+
+  <!-- Card 3 — Complexity -->
+  <g transform="translate(458,44)">
+    <rect width="206" height="154" rx="10" fill="#2a1a0f" stroke="#f78166" stroke-width="1.5"/>
+    <rect width="206" height="5" rx="3" fill="#f78166"/>
+    <text x="103" y="36" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13" font-weight="700" fill="#f78166">High Complexity</text>
+    <text x="103" y="54" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">cyclomatic · threshold 10</text>
+    <line x1="16" y1="64" x2="190" y2="64" stroke="#21262d" stroke-width="1"/>
+    <text x="22" y="82"  font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#f78166">filter_todos  →  58</text>
+    <text x="22" y="99"  font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#e3b341">register_user →  13</text>
+    <text x="22" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#e3b341">classify_todo →  14</text>
+    <text x="22" y="137" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">→ flagged for refactor</text>
+    <text x="22" y="152" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">→ configurable threshold</text>
+  </g>
+
+  <!-- Card 4 — Atomic Safety -->
+  <g transform="translate(678,44)">
+    <rect width="224" height="154" rx="10" fill="#0f2a0f" stroke="#56d364" stroke-width="1.5"/>
+    <rect width="224" height="5" rx="3" fill="#56d364"/>
+    <text x="112" y="36" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13" font-weight="700" fill="#56d364">Atomic Safety</text>
+    <text x="112" y="54" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">backup · patch · verify</text>
+    <line x1="16" y1="64" x2="208" y2="64" stroke="#21262d" stroke-width="1"/>
+    <text x="22" y="82"  font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#56d364">1. backup original</text>
+    <text x="22" y="99"  font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#56d364">2. apply patches</text>
+    <text x="22" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#56d364">3. run tests</text>
+    <text x="22" y="137" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">→ rollback if tests fail</text>
+    <text x="22" y="152" font-family="ui-sans-serif,system-ui,sans-serif" font-size="10" fill="#8b949e">→ CI exit codes</text>
+  </g>
+
+  <text x="460" y="210" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" fill="#484f58">Python 3.9+  ·  TypeScript  ·  tree-sitter AST  ·  zero false-positives from docstrings</text>
+</svg>
