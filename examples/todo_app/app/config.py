@@ -4,12 +4,6 @@ App configuration.
 Slop: unused imports — xml, csv, base64, socket, platform, struct
 """
 
-import xml.etree.ElementTree as ET
-import csv
-import base64
-import socket
-import platform
-import struct
 from typing import Dict, Any
 
 

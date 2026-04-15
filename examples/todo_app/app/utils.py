@@ -9,12 +9,6 @@ Slop in this file:
   - dead function: _old_sort_todos (replaced, never called)
 """
 
-import os
-import logging
-import time
-import itertools
-import functools
-from collections import OrderedDict
 from typing import List, Dict, Any
 from app.models import Todo
 

@@ -7,12 +7,6 @@ Slop:
   - dead functions: _send_welcome_email, _log_registration (stubs never wired up)
 """
 
-import os
-import sys
-import copy
-import threading
-import weakref
-import gc
 from typing import List, Optional, Dict
 
 from app.models import User, validate_email, hash_password

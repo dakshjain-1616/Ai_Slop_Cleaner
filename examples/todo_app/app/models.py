@@ -7,12 +7,8 @@ NOTE: This file has intentional slop:
   - dead function: _legacy_serialize (never called anywhere)
 """
 
-import os
-import sys
 import re
 import json
-import datetime
-import uuid
 import hashlib
 from typing import List, Any
 

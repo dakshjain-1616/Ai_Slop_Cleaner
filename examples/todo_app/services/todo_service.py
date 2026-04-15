@@ -7,12 +7,6 @@ Slop:
   - dead function: _archive_todo, _export_csv (never wired up)
 """
 
-import os
-import random
-import time
-import decimal
-import fractions
-import statistics
 from typing import List, Optional, Dict
 
 from app.models import Todo, User

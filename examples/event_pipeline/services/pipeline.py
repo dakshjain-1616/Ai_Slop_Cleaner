@@ -9,11 +9,6 @@ Slop:
   - dead function: _dry_run_report (never called)
 """
 
-import socket
-import ssl
-import platform
-import hashlib
-import json as _json
 from typing import Any, Dict, Generator, List, Optional
 
 from core.events import Event, EventBus

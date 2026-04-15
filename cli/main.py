@@ -28,7 +28,7 @@ def main():
     )
     parser.add_argument("target", help="Directory or file to clean")
     parser.add_argument(
-        "--output-dir", default="./slop-output",
+        "--output-dir", "--output", dest="output_dir", default="./slop-output",
         help="Where to write reports and JSON artifacts (default: ./slop-output)",
     )
     parser.add_argument(
@@ -40,7 +40,7 @@ def main():
         help="Skip the test-verification step",
     )
     parser.add_argument(
-        "--complexity-threshold", type=int, default=10,
+        "--complexity-threshold", "--threshold", dest="complexity_threshold", type=int, default=10,
         help="Cyclomatic complexity above which a function is flagged (default: 10)",
     )
     parser.add_argument(
@@ -172,7 +172,7 @@ def audit_main():
         help="JSON output file (default: slop-audit.json)",
     )
     parser.add_argument(
-        "--complexity-threshold", type=int, default=10,
+        "--complexity-threshold", "--threshold", dest="complexity_threshold", type=int, default=10,
         help="Complexity threshold (default: 10)",
     )
     parser.add_argument(

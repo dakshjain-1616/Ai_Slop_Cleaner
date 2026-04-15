@@ -14,9 +14,6 @@ Slop:
 """
 
 import re
-import abc
-import inspect
-import textwrap
 from functools import wraps
 from typing import (
     Any,

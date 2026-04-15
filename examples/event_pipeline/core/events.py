@@ -6,10 +6,6 @@ Slop:
   - dead class: EventArchive (never used outside this dead section)
 """
 
-import copy
-import weakref
-import pprint
-import struct
 from collections import defaultdict
 from typing import Any, Callable, Dict, List
 
